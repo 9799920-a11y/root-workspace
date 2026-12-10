@@ -1,0 +1,11 @@
+.bashrc
+.cache/
+.config/
+.dsh/
+.dsh-mattskillsdeck-cache/
+.gitconfig
+.local/
+.npm/
+.profile
+workspace/
+手机存储
